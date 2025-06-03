@@ -6,7 +6,6 @@
 	<title>Login</title>
 	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
 	<link rel="stylesheet" type="text/css" href="css/style.css">
-</head>
 <body>
 	
     <div class="d-flex justify-content-center align-items-center vh-100">
@@ -39,7 +38,7 @@
 		  
 		  <button type="submit" class="btn btn-primary">Login</button> |
 		  <a href="admin-login.php" class="link-secondary">Admin</a> |
-		  <a href="index.php" class="link-secondary">Home</a> |
+		  <a href="./home.php" class="link-secondary">Home</a> |
 		  <a href="signup.php" class="link-secondary">Sign Up</a>
 		</form>
     </div>

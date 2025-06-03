@@ -23,9 +23,10 @@
 				
 			</div>
 			<ul id="navList">
+				
 				<li >
 					<a href="Users.php">
-						<i class="fa fa-users" aria-hidden="true"></i>
+						<i class="fa fa-user-circle" aria-hidden="true"></i>
 						<span>Users</span>
 					</a>
 				</li>

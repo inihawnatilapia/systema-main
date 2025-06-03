@@ -403,7 +403,10 @@ $(function () {
   });
 });
 </script>
-
+	 <script>
+	 	var navList = document.getElementById('navList').children;
+	 	navList.item(3).classList.add("active");
+	 </script>
 </body>
 </html>
 

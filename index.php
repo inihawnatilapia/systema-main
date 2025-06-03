@@ -1,12 +1,18 @@
 <?php
 session_start();
-$logged = false;
-if (isset($_SESSION['user_id']) && isset($_SESSION['username'])) {
-    $logged = true;
-    $user_id = $_SESSION['user_id'];
+if (!isset($_SESSION['user_id']) || !isset($_SESSION['username'])) {
+    header("Location: home.php");
+    exit();
 }
+$logged = true;
+$user_id = $_SESSION['user_id'];
+header("Cache-Control: no-cache, no-store, must-revalidate");
+header("Pragma: no-cache");
+header("Expires: 0"); 
 $notFound = 0;
 ?>
+
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -23,6 +29,11 @@ $notFound = 0;
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="css/style.css">
+    <script>
+      function preventBack(){window.history.forward();}
+      setTimeout(preventBack, 0);
+      window.onunload = function(){};
+    </script>
 </head>
 <body>
     <?php 
@@ -40,6 +51,9 @@ $notFound = 0;
         $posts = getAll($conn);
     }
     $categories = get5Categoies($conn); 
+    if ($posts != 0) {
+        $posts = array_reverse($posts);
+    }
     ?>
 
     <div class="container mt-5">
