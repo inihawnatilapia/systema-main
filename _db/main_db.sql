@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: May 31, 2025 at 06:12 PM
+-- Generation Time: Jun 05, 2025 at 01:41 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.0.30
 
@@ -83,11 +83,19 @@ CREATE TABLE `events` (
 --
 
 INSERT INTO `events` (`id`, `start`, `end`, `title`, `content`, `category`) VALUES
-(6, '2025-05-29 22:25:33', '2025-05-30 05:25:46', 'pahimas', '', ''),
-(7, '2027-09-14 22:25:33', '2025-05-29 22:28:15', 'hilot', 'wag na piro laro aabutan naman ehhh', ''),
-(8, '2027-09-12 22:25:33', '2027-09-12 12:25:46', 'hilot mansanilia', '', ''),
-(9, '2027-05-10 22:25:33', '2027-09-10 23:25:46', 'dbd', '', ''),
-(10, '2025-04-30 22:25:33', '2025-05-01 05:25:46', 'valo', '', '');
+(17, '2025-06-05 19:35:55', '2025-06-06 01:35:57', 'burat', '', ''),
+(18, '2025-06-05 19:37:43', '2025-06-06 19:37:44', 'group 1 defense', '', '');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `grouping`
+--
+
+CREATE TABLE `grouping` (
+  `id` int(11) NOT NULL,
+  `group_number` varchar(255) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 -- --------------------------------------------------------
 
@@ -162,6 +170,12 @@ ALTER TABLE `events`
   ADD PRIMARY KEY (`id`);
 
 --
+-- Indexes for table `grouping`
+--
+ALTER TABLE `grouping`
+  ADD PRIMARY KEY (`id`);
+
+--
 -- Indexes for table `post`
 --
 ALTER TABLE `post`
@@ -194,19 +208,25 @@ ALTER TABLE `category`
 -- AUTO_INCREMENT for table `events`
 --
 ALTER TABLE `events`
-  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
+  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=19;
+
+--
+-- AUTO_INCREMENT for table `grouping`
+--
+ALTER TABLE `grouping`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
 -- AUTO_INCREMENT for table `post`
 --
 ALTER TABLE `post`
-  MODIFY `post_id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=30;
+  MODIFY `post_id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=32;
 
 --
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=17;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
