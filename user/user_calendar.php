@@ -104,7 +104,7 @@ if (isset($_SESSION['user_id']) && isset($_SESSION['username'])) {
 
   <script>
     var navList = document.getElementById('navList').children;
-    navList.item(1).classList.add("active");
+    navList.item(2).classList.add("active");
   </script>
 </body>
 </html>

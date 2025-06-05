@@ -1,3 +1,8 @@
+<?php
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+?>
 <?php 
    
    if (isset($key) && $key == "hhdsfs1263z") {
@@ -40,6 +45,12 @@
 					<a href="Category.php">
 						<i class="fa fa-window-restore" aria-hidden="true"></i>
 						<span>Category</span>
+					</a>
+				</li>
+				<li>
+					<a href="schedule-admin.php">
+						<i class="fa fa-clock-o" aria-hidden="true"></i>
+						<span>Schedule</span>
 					</a>
 				</li>
 				<li>

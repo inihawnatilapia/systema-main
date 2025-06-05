@@ -26,7 +26,7 @@
               <?= htmlspecialchars($_SESSION['username']) ?>
             </a>
             <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="./user/user.php">Profile</a></li>
+              <li><a class="dropdown-item" href="./user/schedule-user.php">Profile</a></li>
               <li><a class="dropdown-item" href="logout.php">Logout</a></li>
             </ul>
           </li>
@@ -36,7 +36,8 @@
           </li>
         <?php endif; ?>
       </ul>
-      <form class="d-flex" role="search" method="GET" action="index.php">
+      <form class="d-flex" role="search" method="GET" 
+      <?= isset($logged) && $logged ? 'action="index.php"' : 'onsubmit="window.location.href=\'login.php\'; return false;"' ?>>
         <input class="form-control me-2" type="search" name="search" placeholder="Search" aria-label="Search">
         <button class="btn btn-outline-success" type="submit">Search</button>
       </form>

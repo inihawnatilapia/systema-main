@@ -1,4 +1,9 @@
-	<input type="checkbox" id="checkbox">
+<?php
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+?>
+<input type="checkbox" id="checkbox">
 	<header class="header">
 		<h2 class="u-name">User Dashboard
 			<label for="checkbox">
@@ -11,7 +16,7 @@
 		<nav class="side-bar">
 			<div class="user-p">
 				<img src="../img/user.jpg">
-				<h4>user</h4>
+				<h4><?php echo htmlspecialchars($_SESSION['username'] ?? 'user'); ?></h4>
 			</div>
 			<ul id="navList">
 				<li>
@@ -21,21 +26,15 @@
 					</a>
 				</li>
 				<li>
-					<a href="../user/user_calendar.php">
-						<i class="fa fa-calendar" aria-hidden="true"></i>
+					<a href="schedule-user.php">
+						<i class="fa fa-clock-o" aria-hidden="true"></i>
 						<span>Schedule</span>
 					</a>
 				</li>
 				<li>
-					<a href="#">
-						<i class="fa fa-group" aria-hidden="true"></i>
-						<span>Group</span>
-					</a>
-				</li>
-				<li>
-					<a href="#">
-						<i class="fa fa-tasks" aria-hidden="true"></i>
-						<span>Template</span>
+					<a href="../user/user_calendar.php">
+						<i class="fa fa-calendar" aria-hidden="true"></i>
+						<span>Calendar</span>
 					</a>
 				</li>
 				<li>
