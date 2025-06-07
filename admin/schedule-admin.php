@@ -12,6 +12,8 @@ if (!isset($_SESSION['admin_id']) || !isset($_SESSION['username'])) {
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css"/>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"/>
     <link href="https://cdn.jsdelivr.net/npm/eonasdan-bootstrap-datetimepicker@4.17.47/build/css/bootstrap-datetimepicker.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css">
     <link rel="stylesheet" href="../css/side-bar.css">
     <link rel="stylesheet" href="./css/style.css">
 </head>
@@ -39,8 +41,8 @@ include "inc/side-nav.php";
         $events = $stmt->fetchAll(PDO::FETCH_ASSOC);
         ?>
         
-        <div class="table-responsive">
-            <table class="table t1 table-bordered table-hover align-middle">
+        <div class="container-fluid px-4 mt-4">
+            <table  id="eventsTable" class="table t1 table-bordered table-hover align-middle">
                 <thead class="table-dark">
                     <tr>
                         <th scope="col">#</th>
@@ -297,6 +299,17 @@ include "inc/side-nav.php";
       });
     });
     </script>
+    <script src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+
+    <script>
+          $('#eventsTable').DataTable({
+      "order": [[ 2, "desc" ]], // Sort by "Start" column by default
+      "columnDefs": [
+        { "orderable": false, "targets": 6 } // Disable sort on "Action" column
+      ]
+    });
+    </script>
+
 </body>
 </html>
 

@@ -41,7 +41,6 @@ if (isset($_SESSION['admin_id']) && isset($_SESSION['username'])) {
 	 	<table class="table t1 table-bordered">
 		  <thead>
 		    <tr>
-		      <th scope="col">#</th>
 		      <th scope="col">Full Name</th>
 		      <th scope="col">username</th>
 		      <th scope="col">Action</th>
@@ -50,7 +49,6 @@ if (isset($_SESSION['admin_id']) && isset($_SESSION['username'])) {
 		  <tbody>
 		  	<?php foreach ($users as $user) { ?>
 		    <tr>
-		      <th scope="row"><?=$user['id'] ?></th>
 		      <td><?=$user['fname'] ?></td>
 		      <td><?=$user['username'] ?></td>
 		      <td>

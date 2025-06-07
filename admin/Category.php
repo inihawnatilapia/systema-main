@@ -41,7 +41,6 @@ if (isset($_SESSION['admin_id']) && isset($_SESSION['username'])) {
 	 	<table class="table t1 table-bordered">
 		  <thead>
 		    <tr>
-		      <th scope="col">#</th>
 		      <th scope="col">Category</th>
 		      <th scope="col">Action</th>
 		    </tr>
@@ -49,7 +48,6 @@ if (isset($_SESSION['admin_id']) && isset($_SESSION['username'])) {
 		  <tbody>
 		  	<?php foreach ($categories as $category) { ?>
 		    <tr>
-		      <th scope="row"><?=$category['id'] ?></th>
 		      <td><?=$category['category'] ?></td>
 		      <td>
 		      	<a href="category-delete.php?id=<?=$category['id'] ?>" class="btn btn-danger">Delete</a>

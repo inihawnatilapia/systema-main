@@ -11,7 +11,7 @@
 	justify-content: space-between;
 	align-items: center;
 	padding: 15px 30px;
-	background: #198754;
+	background: #2e7d32;
 	color: #fff;
 }
 
@@ -64,10 +64,10 @@
 	text-overflow: ellipsis;
 }
 .side-bar ul li:hover {
-	background: #198754;
+	background: #2e7d32;
 }
 .side-bar ul .active {
-	background: #198754;
+	background: #2e7d32;
 }
 .side-bar ul li a {
 	text-decoration: none;

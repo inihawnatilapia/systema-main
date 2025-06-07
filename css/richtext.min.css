@@ -32,7 +32,7 @@
 .richText .richText-form button {
     margin: 10px 0;
     padding: 10px 15px;
-    background-color: #3498db;
+    background-color: #2e7d32;
     border: none;
     color: #fafafa;
     cursor: pointer;
@@ -239,7 +239,7 @@
 }
 
 .richText .richText-editor:focus {
-    border-left: #3498db solid 2px;
+    border-left: #2e7d32 solid 2px;
 }
 
 .richText .richText-initial {
@@ -278,7 +278,7 @@
 }
 
 .richText .richText-help-popup a {
-    color: #3498db;
+    color: #2e7d32;
     text-decoration: underline;
 }
 

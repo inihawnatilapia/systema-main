@@ -1,3 +1,4 @@
+
 <nav class="navbar navbar-expand-lg bg-body-tertiary">
   <div class="container-fluid">
             <?php
@@ -15,9 +16,12 @@
           <a class="nav-link<?= basename($_SERVER['PHP_SELF']) == 'index.php' ? ' active' : '' ?>" href="index.php">Home</a>
         </li>
         <li class="nav-separator">|</li>
-        <li class="nav-item">
-          <a class="nav-link<?= basename($_SERVER['PHP_SELF']) == 'category.php' ? ' active' : '' ?>" href="category.php">Category</a>
-        </li>
+          <li class="nav-item">
+            <a class="nav-link<?= basename($_SERVER['PHP_SELF']) == 'category.php' ? ' active' : '' ?>" 
+                href="<?= $logged ? 'category.php' : 'login.php' ?>">
+                Category
+              </a>
+          </li>
         <li class="nav-separator">|</li>
         <?php if (isset($logged) && $logged): ?>
           <li class="nav-item dropdown">

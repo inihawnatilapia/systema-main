@@ -76,7 +76,7 @@ $notFound = 0;
                                 <div class="card-body">
                                     <h5 class="card-title"><?= $post['post_title'] ?></h5>
                                     <p class="card-text"><?= substr(strip_tags($post['post_text']), 0, 200) ?>...</p>
-                                    <a href="home-view.php?post_id=<?= $post['post_id'] ?>" class="btn btn-primary">Read more</a>
+                                    <a href="index-view.php?post_id=<?= $post['post_id'] ?>" class="btn btn-primary">Read more</a>
                                 </div>
                             </div>
                         </div>

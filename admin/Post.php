@@ -40,7 +40,6 @@ if (isset($_SESSION['admin_id']) && isset($_SESSION['username'])) {
 	 	<table class="table t1 table-bordered">
 		  <thead>
 		    <tr>
-		      <th scope="col">#</th>
 		      <th>Title</th>
 		      <th>Category</th>
 		      <th>Action</th>
@@ -51,7 +50,6 @@ if (isset($_SESSION['admin_id']) && isset($_SESSION['username'])) {
 		  	$category = getCategoryById($conn, $post['category']); 
 		  	?>
 		    <tr>
-		      <th scope="row"><?=$post['post_id'] ?></th>
 		      <td><a href="single_post.php?post_id=<?=$post['post_id'] ?>"><?=$post['post_title'] ?></a></td>
 		      <td>
 		      	<?=$category['category']?>
